@@ -1,0 +1,12 @@
+[Dd]ockerfile
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
+*.log
+.git
+.gitignore
+.github
+README.md
+.dockerignore
